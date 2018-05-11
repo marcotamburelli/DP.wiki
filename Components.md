@@ -12,11 +12,15 @@ responsible to remove a component from a parent; the wrapped DOM element is deta
 
 Components can be appended also in declarative way, just embedding the component (or a generator) inside the JSX definition of another component.
 
-There is another method:
+There there are also the following relevant methods:
 ```typescript
 createObservable<P>(observedEvent?: EventType): IsObservable<P>;
+
+getData(): D;
+
+setData(data: D): void;
 ```
-but I will discuss it later.
+but they will be explained later.
 
 A component can be defined through JSX syntax:
 ```typescript
