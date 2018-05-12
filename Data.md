@@ -95,9 +95,9 @@ Once bound getting data will map the `style` property to the the `style` field a
 As for styles also the `class` property can be bound.
 
 The class can be provided in following ways:
-1. The classical way as a string: `my-class-1 my-class2`.
-2. An array of strings: `[my-class-1, my-class2]`.
+1. The classical way as a string: `'my-class-1 my-class-2'`.
+2. An array of strings: `['my-class-1', 'my-class-2']`.
 3. An object whose fields are class names, and whose value is a boolean that when true the name is 
+included in the class list: `{ ['my-class-1']: true, ['my-class-2']: true }`. (It doesn't ensure the sequence order).
 
-included in the class list. (It doesn't ensure the sequence order).
 The canonical form is the array form.
