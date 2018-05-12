@@ -1,5 +1,5 @@
 # Data
-The UI is modeled around data, and is used to both present and produce data: we could display an array of entity within a list of a table, and we could produce an entity by collecting data from a form. The tool allow to both display and produce data by embedding an object structure within a component. A component can take an object as input to fill specific elements (like input fields) with the field values of the object, and can produce an object whose fields takes the value from the same specific element.
+The UI is modeled around data, and is used to both present and produce data: we could display an array of entity within a list of a table, and we could produce an entity by collecting data from a form. The tool allows both to display and to produce data by embedding an object structure within a component. A component can take an object as input to fill specific elements (like input fields) with the field values of the object, and can produce an object whose fields takes the value from the same specific element.
 A component has 2 methods in order to get and set data.
 ```typescript
 getData(): D;
@@ -27,7 +27,7 @@ const element: dp.Component<Item, HTMLLIElement> = (
 ```
 In such case the field of the produced object would take the value introduced by the user in the HTML input field. While by providing a compatible object it will fill the HTML input field.
 
-Therefore components not only define how the DOM structure, but also allow to define a mapping from a data set to specific DOM properties. The template implicitly defines an entity, where that entity can be provided to the component to set specific values.
+Therefore components not only define the DOM structure, but also allow to define a mapping from a data set to specific DOM properties. The template implicitly defines an entity, where that entity can be provided to the component to set specific values.
 
 ## Binding
 
