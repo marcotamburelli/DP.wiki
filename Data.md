@@ -83,6 +83,14 @@ considering an entity defined as follow:
 * __Setting the Data Entity__: The entity `id` field is transformed to a string and assigned to the DOM `id` attribute.
 * __Getting the Data Entity__: The DOM `id` attributes is parsed and transformed to a number, then assigned to the entity `id` field.
 
+Note that a single component cannot bind to both native properties and field property: the following definition will have unexpected results:
+```typescript
+const element: dp.Component<Item, HTMLLIElement> = (
+  <div id={ idBinder } onclick={(e) => { alert('hello'); }} name="title">
+  </div>
+);
+```
+
 ### Style Binding
 Since `style is a valid DOM property, it's possible to bind a style to an entity field.
 
